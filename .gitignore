@@ -1,0 +1,11 @@
+# Artefatos de build do Arduino
+build/
+*.hex
+*.elf
+*.bin
+
+# Sistema / editores
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
