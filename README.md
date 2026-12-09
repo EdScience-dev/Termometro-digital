@@ -29,6 +29,14 @@ Divisor de tensão: `Vcc → R (20 kΩ) → nó A0 → termistor → GND`.
 
 Ajuste `beta`, `r0`, `R` e `vcc` no início do sketch conforme o seu termistor e a tensão da sua placa (use `vcc = 3.3` e o ADC correspondente em placas de 3,3 V).
 
+## Exemplo de saída
+
+Saída no **Serial Plotter** do Arduino IDE: uma linha de temperatura por amostra, a cada ~100 ms.
+
+![Serial Plotter — exemplo ilustrativo](screenshots/serial-plotter-exemplo.png)
+
+> Imagem **ilustrativa**: gerada rodando a própria fórmula do sketch sobre um perfil de temperatura simulado (25 °C → ~34 °C ao tocar o termistor → esfria). **Não é uma medição real** — para o gráfico de verdade, abra o Serial Plotter com o Arduino conectado.
+
 ## Como usar
 
 1. Abra `Termistor data streamer.ino` no Arduino IDE.
